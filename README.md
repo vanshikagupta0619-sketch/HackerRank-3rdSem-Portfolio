@@ -3,7 +3,7 @@
 Five assigned Software Engineer Prep Kit problems, with commented C reference implementations and local assertion tests.
 
 ## HackerRank profile
-**Profile URL:** Add your public HackerRank profile URL here before submission. Do not use the GitHub URL in this field.
+**Profile URL:** https://www.hackerrank.com/profile/vanshikagupta062
 
 **Star badge:** The activity requires at least a 3-Star HackerRank badge. This repository does not claim that badge has been earned; add a genuine profile/badge screenshot after the account displays it.
 
